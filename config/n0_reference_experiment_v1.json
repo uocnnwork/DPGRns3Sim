@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "experiment_id": "dpgr_dynamic_single_workload_v1",
+  "status": "design_locked_not_yet_executable",
+  "scope": "Pi-informed direct-GO-SD abstraction; five-node analogue of planned TB4 run, then scale",
+  "carrier": {
+    "radios_per_node": 1,
+    "go_control": "direct_one_hop_sd_abstraction_only",
+    "application_data": "same_group_wfd_ip_only",
+    "relay_control": false,
+    "relay_data": false,
+    "management_network_is_carrier": false
+  },
+  "reference": {
+    "node_count": 5,
+    "initial_go_count": 2,
+    "initial_go_ids": [0, 1],
+    "initial_membership": {"0": 0, "1": 1, "2": 0, "3": 0, "4": 1},
+    "initial_positions_m": {
+      "0": [6.0, 8.0],
+      "1": [22.0, 8.0],
+      "2": [3.0, 4.0],
+      "3": [14.0, 13.0],
+      "4": [25.0, 4.0]
+    },
+    "go_capacity_including_self": 4,
+    "arena_m": {"x_min": 0.0, "x_max": 28.0, "y_min": 0.0, "y_max": 16.0},
+    "arena_status": "provisional_simulation_geometry_not_measured_TB4_arena",
+    "runtime_s": 900,
+    "warmup_s": 60,
+    "radio_range_m": 22.0,
+    "radio_range_status": "sensitivity_only_not_measured",
+    "payload": {"bytes": 51200, "kind": "synthetic_single_frame_proxy_not_camera_capture"},
+    "deadline_after_release_s": 180
+  },
+  "mobility": {
+    "enabled_for_go_and_client": true,
+    "per_robot_rng": "separate_mobility_stream_derived_from_master_seed_and_robot_id",
+    "waypoint": "uniform_within_arena_0.5_m_boundary_margin",
+    "speed_mps_uniform": [0.15, 0.25],
+    "pause_after_arrival_s_uniform": [2, 5],
+    "goal_timeout_s": 60,
+    "initial_min_pair_distance_m": 0.8,
+    "policy_visibility": "current_local_goal_and_observed_pose_only"
+  },
+  "jobs": {
+    "enabled_for_every_node_including_go": true,
+    "per_robot_rng": "separate_job_stream_derived_from_master_seed_and_robot_id",
+    "first_release_s_uniform": [65, 180],
+    "subsequent_inter_release_s_uniform": [190, 250],
+    "last_release_s": 700,
+    "destination": "uniform_among_other_robot_ids",
+    "one_pending_per_source": true,
+    "next_release_after_previous_deadline": true,
+    "release_and_payload_are_immutable_across_policies": true,
+    "background_traffic": false,
+    "payload_is_not_sent_over_sd": true,
+    "policy_visibility": "only_own_job_at_release_then_received_status_and_demand_packets"
+  },
+  "decision_flows": {
+    "run_in_parallel": true,
+    "demand": {
+      "trigger": "new_valid_demand_received_by_current_GO",
+      "trigger_delay_ms": 100,
+      "retry_tick_ms": 1000,
+      "purpose": "serve_same_group_image_job_before_deadline",
+      "candidate_actions": ["KEEP", "REASSIGN", "ROLE_ACTION_IF_FEASIBLE", "HOLD"]
+    },
+    "coverage": {
+      "trigger": "periodic_GO_tick_independent_of_job_activity",
+      "tick_ms": 1000,
+      "purpose": "reduce_forecast_link_loss_and_poor_group_geometry",
+      "candidate_actions": ["KEEP", "REASSIGN", "PROMOTE", "REPLACE", "MERGE", "RECOVERY"]
+    },
+    "arbitration": {
+      "global_idle_gate": false,
+      "one_membership_transaction_per_GO_at_a_time": true,
+      "one_membership_transaction_per_robot_at_a_time": true,
+      "priority": "feasible_urgent_demand_before_coverage_only_for_same_conflicted_robot",
+      "coverage_runs_during_unrelated_jobs": true,
+      "coverage_only_deferred_if_local_transfer_or_reservation_would_be_unsafe": true,
+      "record_both_candidate_sets_and_conflict_reason": true
+    }
+  },
+  "comparison": {
+    "primary": ["dpgr_direct_minimal_idle_role_on", "dpgr_direct_demand_only", "fixed_cluster_fixed_role"],
+    "diagnostic_optional": ["dpgr_direct_legacy_slot", "dpgr_direct_minimal_idle_role_off", "dpgr_direct_coverage_only"],
+    "paired_invariants": [
+      "same_master_seed_and_per_robot_rng_streams",
+      "same_initial_positions_and_membership",
+      "same_waypoints_job_release_destination_payload_and_deadline",
+      "same_radio_and_calibration_profile"
+    ],
+    "development_seeds": [11, 12],
+    "five_node_evaluation_seeds": [101, 102, 103, 104, 105],
+    "scale_evaluation_seeds": [101, 102, 103],
+    "seed_split_rule": "development_and_evaluation_sets_disjoint"
+  },
+  "scale": {
+    "node_counts": [5, 10, 20],
+    "initial_go_count_rule": "2*N/5",
+    "arena_area_rule": "reference_area*N/5_with_aspect_ratio_7_to_4",
+    "initial_positions_rule": "seeded_scatter_with_minimum_0.8_m_separation_and_nearest_go_membership",
+    "capacity_rule": "four_total_members_including_go",
+    "interpretation": "10_and_20_nodes_are_extrapolation_not_Pi_or_TB4_validated"
+  },
+  "simulation_profile": {
+    "planned_name": "three_pi_direct_minimal_idle_v1",
+    "historical_c5_profile_is_not_overwritten": true,
+    "unmeasured_parameters": ["radio_distance_law", "TB4_camera_capture_encode", "TB4_pose_error", "multi_station_load_law"]
+  }
+}

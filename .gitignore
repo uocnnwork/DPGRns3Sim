@@ -1,0 +1,61 @@
+# ==============================================================================
+# DPGR — Public Release .gitignore
+# Keep only the final runnable ns-3 engine (src/), configs (config/),
+# campaign/replay/plot scripts (scripts/), minimal runtime helpers under
+# calibration/three_pi/, and top-level entry docs (README.md, run.md,
+# PROJECT_STRUCTURE.md, CMakeLists.txt, result/README.md).
+# ==============================================================================
+
+# --- Historical phases, legacy pre-P6 code, and old tests/tools ---
+/archive/
+/legacy/
+/tools/
+/tests/
+
+# --- Process logs, working plans, and design history ---
+/docs/
+/KEHOACH0611.md
+/task.md
+/TASK_CAP_NHAT_CHON_ROBOT_CHUYEN_VA_RELAY_ANH.md
+
+# --- Calibration history, raw Pi logs, and intermediate evidence ---
+# Keep only the minimal runtime runner helpers, profile/N0 symlinks required by
+# scripts/run_campaign.py, and the U9 reproduction guide linked from run.md.
+/calibration/*
+!/calibration/three_pi/
+/calibration/three_pi/*
+!/calibration/three_pi/run_u8.py
+!/calibration/three_pi/run_n4.py
+!/calibration/three_pi/u8_shared.py
+!/calibration/three_pi/n0_reference_experiment_v1.json
+!/calibration/three_pi/REPRODUCE_U9.md
+!/calibration/three_pi/fits/
+/calibration/three_pi/fits/*
+!/calibration/three_pi/fits/three_pi_direct_minimal_idle_v1.json
+
+# --- Generated simulation outputs and reproducible traces ---
+/out/
+/result/*
+!/result/README.md
+
+# --- Python bytecode, build artifacts, logs, and temp files ---
+**/__pycache__/
+*.py[cod]
+*.o
+*.so
+*.a
+*.out
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# --- OS, IDE, and local agent/sandbox directories ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.agents/
+.aws/
+.codex/

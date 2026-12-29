@@ -1,0 +1,1381 @@
+{
+  "historical_condition_diagnostics_excluded_from_fit": {
+    "n1-inbound-20261117c": {
+      "detach_to_membership_s": null,
+      "detach_to_rollback_A_ip_s": 145.627035,
+      "end_to_end_pass": false,
+      "group_formation_failures": 3,
+      "join_retry_events": 1,
+      "protocol_version": "c3-minimal_idle-v2",
+      "rollback_verified": true,
+      "terminal_state": "ON_A"
+    },
+    "n1-legacy-20261117a": {
+      "detach_to_membership_s": 26.099927,
+      "detach_to_rollback_A_ip_s": null,
+      "end_to_end_pass": true,
+      "group_formation_failures": 0,
+      "join_retry_events": 0,
+      "protocol_version": "legacy_pre_version_tag",
+      "rollback_verified": false,
+      "terminal_state": "ON_B"
+    },
+    "n1-minidle-20261117a": {
+      "detach_to_membership_s": 89.402445,
+      "detach_to_rollback_A_ip_s": null,
+      "end_to_end_pass": true,
+      "group_formation_failures": 2,
+      "join_retry_events": 0,
+      "protocol_version": "c3-minimal_idle-v2",
+      "rollback_verified": false,
+      "terminal_state": "ON_B"
+    }
+  },
+  "name": "three_pi_direct_minimal_idle_v1",
+  "parameters": {
+    "blob_goodput_kbps": {
+      "estimate": 21.29673,
+      "method": "per-run_observation_no_pooling",
+      "n_observations": 1,
+      "n_runs": 1,
+      "observed_max": 21.29673,
+      "observed_min": 21.29673,
+      "source_run_ids": [
+        "n1-joinpause-20261117a"
+      ],
+      "status": "sparse_observation",
+      "unit": "kbps"
+    },
+    "c2_data_with_sd:pi5-white_to_uoc03": {
+      "estimate": 157.963749,
+      "method": "50KiB_one_pair_observation_not_universal_SD_penalty",
+      "n_observations": 1,
+      "n_runs": 1,
+      "observed_max": 157.963749,
+      "observed_min": 157.963749,
+      "source_run_ids": [
+        "c2-pair-sd-20261114f"
+      ],
+      "status": "sparse_observation",
+      "unit": "kbps"
+    },
+    "c2_data_with_sd:uoc03_to_pi5-white": {
+      "estimate": 295.100865,
+      "method": "50KiB_one_pair_observation_not_universal_SD_penalty",
+      "n_observations": 1,
+      "n_runs": 1,
+      "observed_max": 295.100865,
+      "observed_min": 295.100865,
+      "source_run_ids": [
+        "c2-pair-sd-20261114f"
+      ],
+      "status": "sparse_observation",
+      "unit": "kbps"
+    },
+    "c2_data_without_sd:pi5-white_to_uoc03": {
+      "estimate": 525.128205,
+      "method": "50KiB_one_pair_observation_not_universal_SD_penalty",
+      "n_observations": 1,
+      "n_runs": 1,
+      "observed_max": 525.128205,
+      "observed_min": 525.128205,
+      "source_run_ids": [
+        "c2-pair-baseline-20261114b"
+      ],
+      "status": "sparse_observation",
+      "unit": "kbps"
+    },
+    "c2_data_without_sd:uoc03_to_pi5-white": {
+      "estimate": 378.908418,
+      "method": "50KiB_one_pair_observation_not_universal_SD_penalty",
+      "n_observations": 1,
+      "n_runs": 1,
+      "observed_max": 378.908418,
+      "observed_min": 378.908418,
+      "source_run_ids": [
+        "c2-pair-baseline-20261114b"
+      ],
+      "status": "sparse_observation",
+      "unit": "kbps"
+    },
+    "c2_sd_data_ratio_diagnostic": {
+      "pi5-white_to_uoc03": 0.30081,
+      "uoc03_to_pi5-white": 0.778818
+    },
+    "c2_sd_run_outcomes": [
+      {
+        "attempts": 14,
+        "direction": "uoc02_to_uoc03",
+        "load": "sd_only",
+        "matched": 14,
+        "rtt_conditional_success_median_s": 2.935798,
+        "run_id": "c2-sd-first-512-20261114d",
+        "timeouts_or_unmatched": 0
+      },
+      {
+        "attempts": 8,
+        "direction": "uoc03_to_uoc02",
+        "load": "sd_only",
+        "matched": 7,
+        "rtt_conditional_success_median_s": 7.99802,
+        "run_id": "c2-sd-reverse-512-20261114a",
+        "timeouts_or_unmatched": 1
+      },
+      {
+        "attempts": 11,
+        "direction": "uoc02_to_uoc03",
+        "load": "with_data",
+        "matched": 1,
+        "rtt_conditional_success_median_s": 7.065759,
+        "run_id": "c2-pair-sd-20261114f",
+        "timeouts_or_unmatched": 10
+      },
+      {
+        "attempts": 12,
+        "direction": "uoc03_to_uoc02",
+        "load": "with_data",
+        "matched": 11,
+        "rtt_conditional_success_median_s": 7.997368,
+        "run_id": "c2-pair-sd-20261114f",
+        "timeouts_or_unmatched": 1
+      }
+    ],
+    "c2_sd_sd_only:uoc02_to_uoc03": {
+      "attempts": 14,
+      "matched": 14,
+      "rtt_conditional_success_s": {
+        "estimate": 2.935798,
+        "method": "conditional_success_only; transaction values nested in one run, no run-level CI",
+        "n_observations": 14,
+        "n_runs": 1,
+        "observed_max": 6.084786,
+        "observed_min": 2.783169,
+        "source_run_ids": [
+          "c2-sd-first-512-20261114d"
+        ],
+        "status": "sparse_observation",
+        "unit": "s"
+      },
+      "status": "direction_and_payload_specific_not_v3_control_fit"
+    },
+    "c2_sd_sd_only:uoc03_to_uoc02": {
+      "attempts": 8,
+      "matched": 7,
+      "rtt_conditional_success_s": {
+        "estimate": 7.99802,
+        "method": "conditional_success_only; transaction values nested in one run, no run-level CI",
+        "n_observations": 7,
+        "n_runs": 1,
+        "observed_max": 8.143425,
+        "observed_min": 7.338033,
+        "source_run_ids": [
+          "c2-sd-reverse-512-20261114a"
+        ],
+        "status": "sparse_observation",
+        "unit": "s"
+      },
+      "status": "direction_and_payload_specific_not_v3_control_fit"
+    },
+    "c2_sd_with_data:uoc02_to_uoc03": {
+      "attempts": 11,
+      "matched": 1,
+      "rtt_conditional_success_s": {
+        "estimate": 7.065759,
+        "method": "conditional_success_only; transaction values nested in one run, no run-level CI",
+        "n_observations": 1,
+        "n_runs": 1,
+        "observed_max": 7.065759,
+        "observed_min": 7.065759,
+        "source_run_ids": [
+          "c2-pair-sd-20261114f"
+        ],
+        "status": "sparse_observation",
+        "unit": "s"
+      },
+      "status": "direction_and_payload_specific_not_v3_control_fit"
+    },
+    "c2_sd_with_data:uoc03_to_uoc02": {
+      "attempts": 12,
+      "matched": 11,
+      "rtt_conditional_success_s": {
+        "estimate": 7.997368,
+        "method": "conditional_success_only; transaction values nested in one run, no run-level CI",
+        "n_observations": 11,
+        "n_runs": 1,
+        "observed_max": 11.199226,
+        "observed_min": 3.658046,
+        "source_run_ids": [
+          "c2-pair-sd-20261114f"
+        ],
+        "status": "sparse_observation",
+        "unit": "s"
+      },
+      "status": "direction_and_payload_specific_not_v3_control_fit"
+    },
+    "detach_to_membership_s": {
+      "estimate": 5.874092,
+      "method": "per-run_observation_no_pooling",
+      "n_observations": 1,
+      "n_runs": 1,
+      "observed_max": 5.874092,
+      "observed_min": 5.874092,
+      "source_run_ids": [
+        "n1-joinpause-20261117a"
+      ],
+      "status": "sparse_observation",
+      "unit": "s"
+    },
+    "join_request_to_ip_s": {
+      "estimate": 5.732044,
+      "method": "per-run_observation_no_pooling",
+      "n_observations": 1,
+      "n_runs": 1,
+      "observed_max": 5.732044,
+      "observed_min": 5.732044,
+      "source_run_ids": [
+        "n1-joinpause-20261117a"
+      ],
+      "status": "sparse_observation",
+      "unit": "s"
+    },
+    "membership_to_app_s": {
+      "estimate": 0.138367,
+      "method": "per-run_observation_no_pooling",
+      "n_observations": 1,
+      "n_runs": 1,
+      "observed_max": 0.138367,
+      "observed_min": 0.138367,
+      "source_run_ids": [
+        "n1-joinpause-20261117a"
+      ],
+      "status": "sparse_observation",
+      "unit": "s"
+    },
+    "release_to_ack_s": {
+      "estimate": 39.241732,
+      "method": "per-run_observation_no_pooling",
+      "n_observations": 1,
+      "n_runs": 1,
+      "observed_max": 39.241732,
+      "observed_min": 39.241732,
+      "source_run_ids": [
+        "n1-joinpause-20261117a"
+      ],
+      "status": "sparse_observation",
+      "unit": "s"
+    },
+    "sd_match_to_detach_s": {
+      "estimate": 5.717937,
+      "method": "per-run_observation_no_pooling",
+      "n_observations": 1,
+      "n_runs": 1,
+      "observed_max": 5.717937,
+      "observed_min": 5.717937,
+      "source_run_ids": [
+        "n1-joinpause-20261117a"
+      ],
+      "status": "sparse_observation",
+      "unit": "s"
+    },
+    "sd_rtt_s": {
+      "estimate": 8.188937,
+      "method": "per-run_observation_no_pooling",
+      "n_observations": 1,
+      "n_runs": 1,
+      "observed_max": 8.188937,
+      "observed_min": 8.188937,
+      "source_run_ids": [
+        "n1-joinpause-20261117a"
+      ],
+      "status": "sparse_observation",
+      "unit": "s"
+    },
+    "sd_stage_match": {
+      "attempts": 1,
+      "matched": 1,
+      "source_run_ids": [
+        "n1-joinpause-20261117a"
+      ],
+      "status": "sparse_outcome_not_population_probability"
+    }
+  },
+  "reserved_retrospective_run_ids": [
+    "c2-pair-swap-base-20261114a",
+    "c2-pair-swap-sd-20261114a",
+    "c2-sd-both-384-20261114a",
+    "c2-sd-both-512-20261114b",
+    "c2-sd-second-768-20261114a",
+    "n1-joinpause-20261117b"
+  ],
+  "run_provenance": {
+    "c2-pair-baseline-20261114b": {
+      "audit_sha256": "a714e71797fb4db0cf721355782264b4672ecf39c7292ecf5e37ed00229d93cd",
+      "nodes": {
+        "pi5-white": {
+          "config_sha256": "c1fb6282d251ec295fa59c84a2f69b2f44142336b18bc4508a3278bd3bd0c103",
+          "hardware_model": "Raspberry Pi 5 Model B Rev 1.0",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "40bcbf094dfc7a1ddc7833c9f8d4cea056838b226dc901400ab52b1132af91bd",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "eb1aefdbdd1bbee609fb6fefbfafa26cc7e244de8e3e9db3365c8a6db8956744",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+            "turtlebot4ComVerify/metadata.py": "ed01c883b6e9b9f08817e936e479e895389b3bccd24f69f9bccba29628d4d557",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "eef07c274d6314c0bb6e4950a27ee3b9b5ea1454bf5bfd9c5e5179cd5e7d732e"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        },
+        "uoc02": {
+          "config_sha256": "b0396e80a6c443540b9b9ce598949ea146a8b432c57cf7c1e097b3e73c1d4a15",
+          "hardware_model": "Raspberry Pi 4 Model B Rev 1.2",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "40bcbf094dfc7a1ddc7833c9f8d4cea056838b226dc901400ab52b1132af91bd",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "eb1aefdbdd1bbee609fb6fefbfafa26cc7e244de8e3e9db3365c8a6db8956744",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+            "turtlebot4ComVerify/metadata.py": "b9991068fde7690c5bf9eae17c05c76932f28899cfea6c766ac67982baa8cd52",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "eef07c274d6314c0bb6e4950a27ee3b9b5ea1454bf5bfd9c5e5179cd5e7d732e"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        },
+        "uoc03": {
+          "config_sha256": "17c26f53f7d8813c96b59d82ab8c398055143907ea76437316958b16359d7cc3",
+          "hardware_model": "Raspberry Pi 5 Model B Rev 1.0",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "40bcbf094dfc7a1ddc7833c9f8d4cea056838b226dc901400ab52b1132af91bd",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "eb1aefdbdd1bbee609fb6fefbfafa26cc7e244de8e3e9db3365c8a6db8956744",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+            "turtlebot4ComVerify/metadata.py": "b9991068fde7690c5bf9eae17c05c76932f28899cfea6c766ac67982baa8cd52",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "eef07c274d6314c0bb6e4950a27ee3b9b5ea1454bf5bfd9c5e5179cd5e7d732e"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        }
+      }
+    },
+    "c2-pair-sd-20261114f": {
+      "audit_sha256": "eec10b387385b24da32a71cfc2a8eaa1604068eabaaa67ccf254ae7e82693a72",
+      "nodes": {
+        "pi5-white": {
+          "config_sha256": "25db76b403d19182771f328c7fac63e97f2f605122b159b88a3f5fc29dc54b32",
+          "hardware_model": "Raspberry Pi 5 Model B Rev 1.0",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "06996a8d2bd3737c9b27cdd0d98be94fa77463a5e47366011934286d63632e0d",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "eb1aefdbdd1bbee609fb6fefbfafa26cc7e244de8e3e9db3365c8a6db8956744",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+            "turtlebot4ComVerify/metadata.py": "ed01c883b6e9b9f08817e936e479e895389b3bccd24f69f9bccba29628d4d557",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "d5b336347dacce9f161ef390ab1b7fc556b4678c149905076c358a501aa49be0"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        },
+        "uoc02": {
+          "config_sha256": "42bb98b9ba527b0e6a0db291173f9ef30ae4586b5769b3f249b4f62f7537f95f",
+          "hardware_model": "Raspberry Pi 4 Model B Rev 1.2",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "06996a8d2bd3737c9b27cdd0d98be94fa77463a5e47366011934286d63632e0d",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "b1cf87da4f24666f853e0c1f85459f8cd3120c2954ec2f4880ecdc88dcf266e0",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+            "turtlebot4ComVerify/metadata.py": "c8d33f6cb19f80d8d714038e6095cc4efe2c32186a8df2efb652226f52bef156",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "d5b336347dacce9f161ef390ab1b7fc556b4678c149905076c358a501aa49be0"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        },
+        "uoc03": {
+          "config_sha256": "0d3b1c956f92d011986bedb5534de8fe8caee19e4e4a8fe37f557d7a49c33129",
+          "hardware_model": "Raspberry Pi 5 Model B Rev 1.0",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "06996a8d2bd3737c9b27cdd0d98be94fa77463a5e47366011934286d63632e0d",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "b1cf87da4f24666f853e0c1f85459f8cd3120c2954ec2f4880ecdc88dcf266e0",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+            "turtlebot4ComVerify/metadata.py": "c8d33f6cb19f80d8d714038e6095cc4efe2c32186a8df2efb652226f52bef156",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "d5b336347dacce9f161ef390ab1b7fc556b4678c149905076c358a501aa49be0"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        }
+      }
+    },
+    "c2-pair-swap-base-20261114a": {
+      "audit_sha256": "02007c83b352adc5bdfb59242e764f7fcf62ce7520c01e12ef973757e6c20594",
+      "nodes": {
+        "pi5-white": {
+          "config_sha256": "820e72b755df9aa580c2aa8572d33ed06a28e1b5d70dec8213e22ce48051b029",
+          "hardware_model": "Raspberry Pi 5 Model B Rev 1.0",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "06996a8d2bd3737c9b27cdd0d98be94fa77463a5e47366011934286d63632e0d",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "eb1aefdbdd1bbee609fb6fefbfafa26cc7e244de8e3e9db3365c8a6db8956744",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+            "turtlebot4ComVerify/metadata.py": "ed01c883b6e9b9f08817e936e479e895389b3bccd24f69f9bccba29628d4d557",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "d5b336347dacce9f161ef390ab1b7fc556b4678c149905076c358a501aa49be0"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        },
+        "uoc02": {
+          "config_sha256": "6ec5d4fe5f5570dc18113d209e8a1db65d01997c0b2c9ac63249525fb18eb848",
+          "hardware_model": "Raspberry Pi 4 Model B Rev 1.2",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "06996a8d2bd3737c9b27cdd0d98be94fa77463a5e47366011934286d63632e0d",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "b1cf87da4f24666f853e0c1f85459f8cd3120c2954ec2f4880ecdc88dcf266e0",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+            "turtlebot4ComVerify/metadata.py": "c8d33f6cb19f80d8d714038e6095cc4efe2c32186a8df2efb652226f52bef156",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "d5b336347dacce9f161ef390ab1b7fc556b4678c149905076c358a501aa49be0"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        },
+        "uoc03": {
+          "config_sha256": "212167afb327f96f3192981ace8aa94d9dd9baaff941b45ab4e8dcc50b456c26",
+          "hardware_model": "Raspberry Pi 5 Model B Rev 1.0",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "06996a8d2bd3737c9b27cdd0d98be94fa77463a5e47366011934286d63632e0d",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "b1cf87da4f24666f853e0c1f85459f8cd3120c2954ec2f4880ecdc88dcf266e0",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+            "turtlebot4ComVerify/metadata.py": "c8d33f6cb19f80d8d714038e6095cc4efe2c32186a8df2efb652226f52bef156",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "d5b336347dacce9f161ef390ab1b7fc556b4678c149905076c358a501aa49be0"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        }
+      }
+    },
+    "c2-pair-swap-sd-20261114a": {
+      "audit_sha256": "b942f6ef81b31185b22d8a20ceac52d9990e510e4f2167bf7263664cf948bafe",
+      "nodes": {
+        "pi5-white": {
+          "config_sha256": "f8625a6e4fc11091d4b481feb3d4b4a74fd8e311816e74886b9b9d9539339a37",
+          "hardware_model": "Raspberry Pi 5 Model B Rev 1.0",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "06996a8d2bd3737c9b27cdd0d98be94fa77463a5e47366011934286d63632e0d",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "eb1aefdbdd1bbee609fb6fefbfafa26cc7e244de8e3e9db3365c8a6db8956744",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+            "turtlebot4ComVerify/metadata.py": "ed01c883b6e9b9f08817e936e479e895389b3bccd24f69f9bccba29628d4d557",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "d5b336347dacce9f161ef390ab1b7fc556b4678c149905076c358a501aa49be0"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        },
+        "uoc02": {
+          "config_sha256": "2af83e449cf6154ad029e55cea736d5232f8e8e1218603294921445f69c0c304",
+          "hardware_model": "Raspberry Pi 4 Model B Rev 1.2",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "06996a8d2bd3737c9b27cdd0d98be94fa77463a5e47366011934286d63632e0d",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "b1cf87da4f24666f853e0c1f85459f8cd3120c2954ec2f4880ecdc88dcf266e0",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+            "turtlebot4ComVerify/metadata.py": "c8d33f6cb19f80d8d714038e6095cc4efe2c32186a8df2efb652226f52bef156",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "d5b336347dacce9f161ef390ab1b7fc556b4678c149905076c358a501aa49be0"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        },
+        "uoc03": {
+          "config_sha256": "de7ad1e1c0d0e0594eb38b4f329fc1046fe9b966aa046d323029e9b8209baf5c",
+          "hardware_model": "Raspberry Pi 5 Model B Rev 1.0",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "06996a8d2bd3737c9b27cdd0d98be94fa77463a5e47366011934286d63632e0d",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "b1cf87da4f24666f853e0c1f85459f8cd3120c2954ec2f4880ecdc88dcf266e0",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+            "turtlebot4ComVerify/metadata.py": "c8d33f6cb19f80d8d714038e6095cc4efe2c32186a8df2efb652226f52bef156",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "d5b336347dacce9f161ef390ab1b7fc556b4678c149905076c358a501aa49be0"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        }
+      }
+    },
+    "c2-sd-both-384-20261114a": {
+      "audit_sha256": "ca4ae3d70a52a99fa206849d154a62833b3cee0ced9268c41813755956818207",
+      "nodes": {
+        "uoc02": {
+          "config_sha256": "1b36b3d53aac79d2bcdee3bbd131f6b9391f6ff259abe98964536df81aa1c919",
+          "hardware_model": "Raspberry Pi 4 Model B Rev 1.2",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "17f3102202ffe447e6bbe668462fae8dfd259739f33ff9ec25cb2c2f30e7cb37",
+            "turtlebot4ComVerify/c2_three_pi.py": "8a1d415bed7805555986b64931f495e7747c1efa7555fdee3c78ce4ab8cf9635",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "7e7c7c7aa174f436593cded931fd67580e30f9288db4d8373e3d15a5406f853d",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+            "turtlebot4ComVerify/metadata.py": "b9991068fde7690c5bf9eae17c05c76932f28899cfea6c766ac67982baa8cd52",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "eef07c274d6314c0bb6e4950a27ee3b9b5ea1454bf5bfd9c5e5179cd5e7d732e"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        },
+        "uoc03": {
+          "config_sha256": "edf6ad71fce27eb67af418dc919e4b319b30cc57c85209004f65e6267da28626",
+          "hardware_model": "Raspberry Pi 5 Model B Rev 1.0",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "17f3102202ffe447e6bbe668462fae8dfd259739f33ff9ec25cb2c2f30e7cb37",
+            "turtlebot4ComVerify/c2_three_pi.py": "8a1d415bed7805555986b64931f495e7747c1efa7555fdee3c78ce4ab8cf9635",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "7e7c7c7aa174f436593cded931fd67580e30f9288db4d8373e3d15a5406f853d",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+            "turtlebot4ComVerify/metadata.py": "b9991068fde7690c5bf9eae17c05c76932f28899cfea6c766ac67982baa8cd52",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "eef07c274d6314c0bb6e4950a27ee3b9b5ea1454bf5bfd9c5e5179cd5e7d732e"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        }
+      }
+    },
+    "c2-sd-both-512-20261114b": {
+      "audit_sha256": "a80c9e3719e2744523cb6ef6d40ad5482ec699a4b95f63c2135b48434f68b338",
+      "nodes": {
+        "uoc02": {
+          "config_sha256": "117788b1d65e0ffd9f82df39c7edebdfb9c79863adf06b173f0d498fd7bdc7f2",
+          "hardware_model": "Raspberry Pi 4 Model B Rev 1.2",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "17f3102202ffe447e6bbe668462fae8dfd259739f33ff9ec25cb2c2f30e7cb37",
+            "turtlebot4ComVerify/c2_three_pi.py": "8a1d415bed7805555986b64931f495e7747c1efa7555fdee3c78ce4ab8cf9635",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "7e7c7c7aa174f436593cded931fd67580e30f9288db4d8373e3d15a5406f853d",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+            "turtlebot4ComVerify/metadata.py": "ed01c883b6e9b9f08817e936e479e895389b3bccd24f69f9bccba29628d4d557",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "eef07c274d6314c0bb6e4950a27ee3b9b5ea1454bf5bfd9c5e5179cd5e7d732e"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        },
+        "uoc03": {
+          "config_sha256": "41e6569b48d9c6d8efc606cdceb1fe555eb8ba352f0c1422c1fc18e01224cd0c",
+          "hardware_model": "Raspberry Pi 5 Model B Rev 1.0",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "17f3102202ffe447e6bbe668462fae8dfd259739f33ff9ec25cb2c2f30e7cb37",
+            "turtlebot4ComVerify/c2_three_pi.py": "8a1d415bed7805555986b64931f495e7747c1efa7555fdee3c78ce4ab8cf9635",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "7e7c7c7aa174f436593cded931fd67580e30f9288db4d8373e3d15a5406f853d",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+            "turtlebot4ComVerify/metadata.py": "ed01c883b6e9b9f08817e936e479e895389b3bccd24f69f9bccba29628d4d557",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "eef07c274d6314c0bb6e4950a27ee3b9b5ea1454bf5bfd9c5e5179cd5e7d732e"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        }
+      }
+    },
+    "c2-sd-first-512-20261114d": {
+      "audit_sha256": "c7cf16b139f3f542816c8b68bebce74d88ac3921fee4e1e5ba4f7e400b755d80",
+      "nodes": {
+        "uoc02": {
+          "config_sha256": "3059d52aea0dce39ca4adde9d72bda409cd1ebfa46b5e685af3746fcc1d31eb2",
+          "hardware_model": "Raspberry Pi 4 Model B Rev 1.2",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "40bcbf094dfc7a1ddc7833c9f8d4cea056838b226dc901400ab52b1132af91bd",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "eb1aefdbdd1bbee609fb6fefbfafa26cc7e244de8e3e9db3365c8a6db8956744",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+            "turtlebot4ComVerify/metadata.py": "b9991068fde7690c5bf9eae17c05c76932f28899cfea6c766ac67982baa8cd52",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "d5b336347dacce9f161ef390ab1b7fc556b4678c149905076c358a501aa49be0"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        },
+        "uoc03": {
+          "config_sha256": "dd0b05581ed3f0b71e8c5a72f31d1e4153a7c703c987d96aa5a872fe304901a9",
+          "hardware_model": "Raspberry Pi 5 Model B Rev 1.0",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "40bcbf094dfc7a1ddc7833c9f8d4cea056838b226dc901400ab52b1132af91bd",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "eb1aefdbdd1bbee609fb6fefbfafa26cc7e244de8e3e9db3365c8a6db8956744",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+            "turtlebot4ComVerify/metadata.py": "b9991068fde7690c5bf9eae17c05c76932f28899cfea6c766ac67982baa8cd52",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "d5b336347dacce9f161ef390ab1b7fc556b4678c149905076c358a501aa49be0"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        }
+      }
+    },
+    "c2-sd-reverse-512-20261114a": {
+      "audit_sha256": "8e578d79d57a217e7d3815bfee0518cd08d41710ae9388cfdb80661f17698c58",
+      "nodes": {
+        "uoc02": {
+          "config_sha256": "7a9888e2d8ebebf707809e6d663ea13ff0564562a25547a0cf047c07e543c42d",
+          "hardware_model": "Raspberry Pi 4 Model B Rev 1.2",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "06996a8d2bd3737c9b27cdd0d98be94fa77463a5e47366011934286d63632e0d",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "b1cf87da4f24666f853e0c1f85459f8cd3120c2954ec2f4880ecdc88dcf266e0",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+            "turtlebot4ComVerify/metadata.py": "c8d33f6cb19f80d8d714038e6095cc4efe2c32186a8df2efb652226f52bef156",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "d5b336347dacce9f161ef390ab1b7fc556b4678c149905076c358a501aa49be0"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        },
+        "uoc03": {
+          "config_sha256": "46fedbe50bc572bc8b63d975b3d5f87046530be8df33505927f6bbf3b20a3c5c",
+          "hardware_model": "Raspberry Pi 5 Model B Rev 1.0",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "06996a8d2bd3737c9b27cdd0d98be94fa77463a5e47366011934286d63632e0d",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "b1cf87da4f24666f853e0c1f85459f8cd3120c2954ec2f4880ecdc88dcf266e0",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+            "turtlebot4ComVerify/metadata.py": "c8d33f6cb19f80d8d714038e6095cc4efe2c32186a8df2efb652226f52bef156",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "d5b336347dacce9f161ef390ab1b7fc556b4678c149905076c358a501aa49be0"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        }
+      }
+    },
+    "c2-sd-second-768-20261114a": {
+      "audit_sha256": "baf0d5ee4ba898b30955b9160de0452d61944148940a802f26a265af0b7ac741",
+      "nodes": {
+        "uoc02": {
+          "config_sha256": "3a74715104e335345a7e64e2e085e3071bc33b01ebd489c2c33b84cee663aa4a",
+          "hardware_model": "Raspberry Pi 4 Model B Rev 1.2",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "06996a8d2bd3737c9b27cdd0d98be94fa77463a5e47366011934286d63632e0d",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "b1cf87da4f24666f853e0c1f85459f8cd3120c2954ec2f4880ecdc88dcf266e0",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+            "turtlebot4ComVerify/metadata.py": "c8d33f6cb19f80d8d714038e6095cc4efe2c32186a8df2efb652226f52bef156",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "d5b336347dacce9f161ef390ab1b7fc556b4678c149905076c358a501aa49be0"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        },
+        "uoc03": {
+          "config_sha256": "0142a00b516630a03914f0598d94668b39b133009637f6f12702d10b179a0701",
+          "hardware_model": "Raspberry Pi 5 Model B Rev 1.0",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "06996a8d2bd3737c9b27cdd0d98be94fa77463a5e47366011934286d63632e0d",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "b1cf87da4f24666f853e0c1f85459f8cd3120c2954ec2f4880ecdc88dcf266e0",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+            "turtlebot4ComVerify/metadata.py": "c8d33f6cb19f80d8d714038e6095cc4efe2c32186a8df2efb652226f52bef156",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "d5b336347dacce9f161ef390ab1b7fc556b4678c149905076c358a501aa49be0"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        }
+      }
+    },
+    "n1-inbound-20261117c": {
+      "audit_sha256": "4d39a65891d0a8e12166c82bb4224417f59f9614e989a4595fc670cafe9fafac",
+      "nodes": {
+        "pi5-white": {
+          "config_sha256": "e8f97b4f563548fa62a880652e9e9adc1a9bbc51acd74af5aa6cf170f8106d98",
+          "hardware_model": "Raspberry Pi 5 Model B Rev 1.0",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "06996a8d2bd3737c9b27cdd0d98be94fa77463a5e47366011934286d63632e0d",
+            "turtlebot4ComVerify/c3_protocol.py": "7c8f57afee0919c0a18507dd1cfb2d82e377364e850a9a2740353f7a4a99423e",
+            "turtlebot4ComVerify/c3_three_pi.py": "e3632c6e0da452cb768368ce5f4f15c78a356a72ad0dbf9b976b18543b3a9a24",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "07fd0dc9bd36c5d77b1db388e90fb3047803fdc659bcd3761e07948665e4373a",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "bd35628f311673878e77587df1b5751705bacac5b57bf1c72db31f32c5a5bc01",
+            "turtlebot4ComVerify/metadata.py": "c8d33f6cb19f80d8d714038e6095cc4efe2c32186a8df2efb652226f52bef156",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "4823be9902ce2513582fef171ff09628b46f027e4e0e186e640ed67a5bfd28e5"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        },
+        "uoc02": {
+          "config_sha256": "4cb69797e0f9f2e7dea86d6e0431ceb9b72c576431a74166308a0b55f94d92a9",
+          "hardware_model": "Raspberry Pi 4 Model B Rev 1.2",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "06996a8d2bd3737c9b27cdd0d98be94fa77463a5e47366011934286d63632e0d",
+            "turtlebot4ComVerify/c3_protocol.py": "7c8f57afee0919c0a18507dd1cfb2d82e377364e850a9a2740353f7a4a99423e",
+            "turtlebot4ComVerify/c3_three_pi.py": "e3632c6e0da452cb768368ce5f4f15c78a356a72ad0dbf9b976b18543b3a9a24",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "07fd0dc9bd36c5d77b1db388e90fb3047803fdc659bcd3761e07948665e4373a",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "bd35628f311673878e77587df1b5751705bacac5b57bf1c72db31f32c5a5bc01",
+            "turtlebot4ComVerify/metadata.py": "c8d33f6cb19f80d8d714038e6095cc4efe2c32186a8df2efb652226f52bef156",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "4823be9902ce2513582fef171ff09628b46f027e4e0e186e640ed67a5bfd28e5"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        },
+        "uoc03": {
+          "config_sha256": "1f9ecb70239e4f3991a8b40e2b8a81c214167d8c918f3be84726257c0c965e6a",
+          "hardware_model": "Raspberry Pi 5 Model B Rev 1.0",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "06996a8d2bd3737c9b27cdd0d98be94fa77463a5e47366011934286d63632e0d",
+            "turtlebot4ComVerify/c3_protocol.py": "7c8f57afee0919c0a18507dd1cfb2d82e377364e850a9a2740353f7a4a99423e",
+            "turtlebot4ComVerify/c3_three_pi.py": "e3632c6e0da452cb768368ce5f4f15c78a356a72ad0dbf9b976b18543b3a9a24",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "07fd0dc9bd36c5d77b1db388e90fb3047803fdc659bcd3761e07948665e4373a",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "bd35628f311673878e77587df1b5751705bacac5b57bf1c72db31f32c5a5bc01",
+            "turtlebot4ComVerify/metadata.py": "c8d33f6cb19f80d8d714038e6095cc4efe2c32186a8df2efb652226f52bef156",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "4823be9902ce2513582fef171ff09628b46f027e4e0e186e640ed67a5bfd28e5"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        }
+      }
+    },
+    "n1-joinpause-20261117a": {
+      "audit_sha256": "8da9cd168796234eb2072c9543f92c46087d60b601ca464cdeddde291c793fd5",
+      "nodes": {
+        "pi5-white": {
+          "config_sha256": "526e70526e792ecb90459ca7014342722257cac6bf659d6a9ade570bcd56bb18",
+          "hardware_model": "Raspberry Pi 5 Model B Rev 1.0",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "06996a8d2bd3737c9b27cdd0d98be94fa77463a5e47366011934286d63632e0d",
+            "turtlebot4ComVerify/c3_protocol.py": "7c8f57afee0919c0a18507dd1cfb2d82e377364e850a9a2740353f7a4a99423e",
+            "turtlebot4ComVerify/c3_three_pi.py": "0f22fa3e61903ed6bdcf5ebac858c73d4a40c6c92804f5dc7aa9dc72d9e22684",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "07fd0dc9bd36c5d77b1db388e90fb3047803fdc659bcd3761e07948665e4373a",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "bd35628f311673878e77587df1b5751705bacac5b57bf1c72db31f32c5a5bc01",
+            "turtlebot4ComVerify/metadata.py": "c8d33f6cb19f80d8d714038e6095cc4efe2c32186a8df2efb652226f52bef156",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "5592546e1d7c13b00c4c6120ef4b9131e8ed1d7ba2e97c43fe4f4bd746521d6e"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        },
+        "uoc02": {
+          "config_sha256": "6f0b99c400134a6a6929df7e64a341e8615272632e3ac95a1508864935bbe304",
+          "hardware_model": "Raspberry Pi 4 Model B Rev 1.2",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "06996a8d2bd3737c9b27cdd0d98be94fa77463a5e47366011934286d63632e0d",
+            "turtlebot4ComVerify/c3_protocol.py": "7c8f57afee0919c0a18507dd1cfb2d82e377364e850a9a2740353f7a4a99423e",
+            "turtlebot4ComVerify/c3_three_pi.py": "0f22fa3e61903ed6bdcf5ebac858c73d4a40c6c92804f5dc7aa9dc72d9e22684",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "07fd0dc9bd36c5d77b1db388e90fb3047803fdc659bcd3761e07948665e4373a",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "bd35628f311673878e77587df1b5751705bacac5b57bf1c72db31f32c5a5bc01",
+            "turtlebot4ComVerify/metadata.py": "c8d33f6cb19f80d8d714038e6095cc4efe2c32186a8df2efb652226f52bef156",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "5592546e1d7c13b00c4c6120ef4b9131e8ed1d7ba2e97c43fe4f4bd746521d6e"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        },
+        "uoc03": {
+          "config_sha256": "38645a6883b8c458a496dc2f8426d3fb315c66e732e572618c276244fee9c394",
+          "hardware_model": "Raspberry Pi 5 Model B Rev 1.0",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "06996a8d2bd3737c9b27cdd0d98be94fa77463a5e47366011934286d63632e0d",
+            "turtlebot4ComVerify/c3_protocol.py": "7c8f57afee0919c0a18507dd1cfb2d82e377364e850a9a2740353f7a4a99423e",
+            "turtlebot4ComVerify/c3_three_pi.py": "0f22fa3e61903ed6bdcf5ebac858c73d4a40c6c92804f5dc7aa9dc72d9e22684",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "07fd0dc9bd36c5d77b1db388e90fb3047803fdc659bcd3761e07948665e4373a",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "bd35628f311673878e77587df1b5751705bacac5b57bf1c72db31f32c5a5bc01",
+            "turtlebot4ComVerify/metadata.py": "c8d33f6cb19f80d8d714038e6095cc4efe2c32186a8df2efb652226f52bef156",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "5592546e1d7c13b00c4c6120ef4b9131e8ed1d7ba2e97c43fe4f4bd746521d6e"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        }
+      }
+    },
+    "n1-joinpause-20261117b": {
+      "audit_sha256": "58882df2e776e46623056ff7a52c0635e5ab2b9c4c8a52cdab5bf29ddbe1eb21",
+      "nodes": {
+        "pi5-white": {
+          "config_sha256": "34a6506f968cba0de055b41a88429130a35451e4de6d514dc05d737281146617",
+          "hardware_model": "Raspberry Pi 5 Model B Rev 1.0",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "06996a8d2bd3737c9b27cdd0d98be94fa77463a5e47366011934286d63632e0d",
+            "turtlebot4ComVerify/c3_protocol.py": "7c8f57afee0919c0a18507dd1cfb2d82e377364e850a9a2740353f7a4a99423e",
+            "turtlebot4ComVerify/c3_three_pi.py": "0f22fa3e61903ed6bdcf5ebac858c73d4a40c6c92804f5dc7aa9dc72d9e22684",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "07fd0dc9bd36c5d77b1db388e90fb3047803fdc659bcd3761e07948665e4373a",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "bd35628f311673878e77587df1b5751705bacac5b57bf1c72db31f32c5a5bc01",
+            "turtlebot4ComVerify/metadata.py": "c8d33f6cb19f80d8d714038e6095cc4efe2c32186a8df2efb652226f52bef156",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "5592546e1d7c13b00c4c6120ef4b9131e8ed1d7ba2e97c43fe4f4bd746521d6e"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        },
+        "uoc02": {
+          "config_sha256": "0c05d63056cff01de33856b5ee53b7d8627b2c66e0dad39bf3aa958325ab363e",
+          "hardware_model": "Raspberry Pi 4 Model B Rev 1.2",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "06996a8d2bd3737c9b27cdd0d98be94fa77463a5e47366011934286d63632e0d",
+            "turtlebot4ComVerify/c3_protocol.py": "7c8f57afee0919c0a18507dd1cfb2d82e377364e850a9a2740353f7a4a99423e",
+            "turtlebot4ComVerify/c3_three_pi.py": "0f22fa3e61903ed6bdcf5ebac858c73d4a40c6c92804f5dc7aa9dc72d9e22684",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "07fd0dc9bd36c5d77b1db388e90fb3047803fdc659bcd3761e07948665e4373a",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "bd35628f311673878e77587df1b5751705bacac5b57bf1c72db31f32c5a5bc01",
+            "turtlebot4ComVerify/metadata.py": "c8d33f6cb19f80d8d714038e6095cc4efe2c32186a8df2efb652226f52bef156",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "5592546e1d7c13b00c4c6120ef4b9131e8ed1d7ba2e97c43fe4f4bd746521d6e"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        },
+        "uoc03": {
+          "config_sha256": "54c84655f550c725fd17c4cf415a4f3fcbf269c5c7ecbcc388c8c07af57979d8",
+          "hardware_model": "Raspberry Pi 5 Model B Rev 1.0",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "06996a8d2bd3737c9b27cdd0d98be94fa77463a5e47366011934286d63632e0d",
+            "turtlebot4ComVerify/c3_protocol.py": "7c8f57afee0919c0a18507dd1cfb2d82e377364e850a9a2740353f7a4a99423e",
+            "turtlebot4ComVerify/c3_three_pi.py": "0f22fa3e61903ed6bdcf5ebac858c73d4a40c6c92804f5dc7aa9dc72d9e22684",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "07fd0dc9bd36c5d77b1db388e90fb3047803fdc659bcd3761e07948665e4373a",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "bd35628f311673878e77587df1b5751705bacac5b57bf1c72db31f32c5a5bc01",
+            "turtlebot4ComVerify/metadata.py": "c8d33f6cb19f80d8d714038e6095cc4efe2c32186a8df2efb652226f52bef156",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "5592546e1d7c13b00c4c6120ef4b9131e8ed1d7ba2e97c43fe4f4bd746521d6e"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        }
+      }
+    },
+    "n1-legacy-20261117a": {
+      "audit_sha256": "f753da4d506620adb8b8631b720ef6372ae389df567f476ceb96e06ab9a913f9",
+      "nodes": {
+        "pi5-white": {
+          "config_sha256": "0ae309a5fbc11c6cc27a0a8e4965087c05b8b018b16db3aebec6c4d9eaeae041",
+          "hardware_model": "Raspberry Pi 5 Model B Rev 1.0",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "06996a8d2bd3737c9b27cdd0d98be94fa77463a5e47366011934286d63632e0d",
+            "turtlebot4ComVerify/c3_protocol.py": "1fb1abd6583861d77a5130d8a15fdc4e7780b311e04b0414ba6b0009542200ca",
+            "turtlebot4ComVerify/c3_three_pi.py": "3ad33061d1b86979f1213432d059012251f55eb3fcde650065cbff312532a94f",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "8107792c8684e2e9c1698579db369e533f9d78d4d9427e53ec876ab3658a2b0f",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+            "turtlebot4ComVerify/metadata.py": "c8d33f6cb19f80d8d714038e6095cc4efe2c32186a8df2efb652226f52bef156",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "6d07eff573481cb509931b106aee50975dd8c8cd601636782f8e5a9ee749ce97"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        },
+        "uoc02": {
+          "config_sha256": "25c3f260d78438918c70890b89e5a0543643b1a3c26995eca26e5278688fb558",
+          "hardware_model": "Raspberry Pi 4 Model B Rev 1.2",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "06996a8d2bd3737c9b27cdd0d98be94fa77463a5e47366011934286d63632e0d",
+            "turtlebot4ComVerify/c3_protocol.py": "1fb1abd6583861d77a5130d8a15fdc4e7780b311e04b0414ba6b0009542200ca",
+            "turtlebot4ComVerify/c3_three_pi.py": "3ad33061d1b86979f1213432d059012251f55eb3fcde650065cbff312532a94f",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "8107792c8684e2e9c1698579db369e533f9d78d4d9427e53ec876ab3658a2b0f",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+            "turtlebot4ComVerify/metadata.py": "c8d33f6cb19f80d8d714038e6095cc4efe2c32186a8df2efb652226f52bef156",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "6d07eff573481cb509931b106aee50975dd8c8cd601636782f8e5a9ee749ce97"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        },
+        "uoc03": {
+          "config_sha256": "37ab686dacb6b6c193de896552201c07771d699892b2ed6aed264d19a0ba8240",
+          "hardware_model": "Raspberry Pi 5 Model B Rev 1.0",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "06996a8d2bd3737c9b27cdd0d98be94fa77463a5e47366011934286d63632e0d",
+            "turtlebot4ComVerify/c3_protocol.py": "1fb1abd6583861d77a5130d8a15fdc4e7780b311e04b0414ba6b0009542200ca",
+            "turtlebot4ComVerify/c3_three_pi.py": "3ad33061d1b86979f1213432d059012251f55eb3fcde650065cbff312532a94f",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "8107792c8684e2e9c1698579db369e533f9d78d4d9427e53ec876ab3658a2b0f",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+            "turtlebot4ComVerify/metadata.py": "c8d33f6cb19f80d8d714038e6095cc4efe2c32186a8df2efb652226f52bef156",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "6d07eff573481cb509931b106aee50975dd8c8cd601636782f8e5a9ee749ce97"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        }
+      }
+    },
+    "n1-minidle-20261117a": {
+      "audit_sha256": "dc053bebe65567b43a1886e355a9b9a2538abe6536e876f2d9935c17fc00f955",
+      "nodes": {
+        "pi5-white": {
+          "config_sha256": "bc1e8b5a2514f21536d972ea1052c1320a3b4a18127b04067ab44fb49078ff45",
+          "hardware_model": "Raspberry Pi 5 Model B Rev 1.0",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "06996a8d2bd3737c9b27cdd0d98be94fa77463a5e47366011934286d63632e0d",
+            "turtlebot4ComVerify/c3_protocol.py": "7c8f57afee0919c0a18507dd1cfb2d82e377364e850a9a2740353f7a4a99423e",
+            "turtlebot4ComVerify/c3_three_pi.py": "0ed2f30ecd3a43e5f53305c3a0471ad082b5e5a063cb797de2b0cb0af7e1ee90",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "fc69eadc7bdb81230645a8dea759c861d21805ae3c29aba0f6549302d7aa9477",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+            "turtlebot4ComVerify/metadata.py": "c8d33f6cb19f80d8d714038e6095cc4efe2c32186a8df2efb652226f52bef156",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "0dc2d9fa65f4f295aba7797798f4df7af20eef84d8ef89ea38bd9192de941b7d"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        },
+        "uoc02": {
+          "config_sha256": "a3a7bcde4785fe208f8da2588724100025395bc4ef5e7558038a14af500a6eab",
+          "hardware_model": "Raspberry Pi 4 Model B Rev 1.2",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "06996a8d2bd3737c9b27cdd0d98be94fa77463a5e47366011934286d63632e0d",
+            "turtlebot4ComVerify/c3_protocol.py": "7c8f57afee0919c0a18507dd1cfb2d82e377364e850a9a2740353f7a4a99423e",
+            "turtlebot4ComVerify/c3_three_pi.py": "0ed2f30ecd3a43e5f53305c3a0471ad082b5e5a063cb797de2b0cb0af7e1ee90",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "fc69eadc7bdb81230645a8dea759c861d21805ae3c29aba0f6549302d7aa9477",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+            "turtlebot4ComVerify/metadata.py": "c8d33f6cb19f80d8d714038e6095cc4efe2c32186a8df2efb652226f52bef156",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "0dc2d9fa65f4f295aba7797798f4df7af20eef84d8ef89ea38bd9192de941b7d"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        },
+        "uoc03": {
+          "config_sha256": "dd6666d9ea5a395081a647548feaa140c3c930276834e92c7442e7e56680a345",
+          "hardware_model": "Raspberry Pi 5 Model B Rev 1.0",
+          "measurement_protocol_sha256": null,
+          "source_sha256": {
+            "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "turtlebot4ComVerify/c1_three_pi.py": "b6d201373da810bd48b1d0b7c3a4031475c01ee5e5c7cfe5653dd3827808abb6",
+            "turtlebot4ComVerify/c2_data.py": "e32243950b874077ecab67462c3bc26798d99f2d74dbc981f4273f381054af65",
+            "turtlebot4ComVerify/c2_three_pi.py": "06996a8d2bd3737c9b27cdd0d98be94fa77463a5e47366011934286d63632e0d",
+            "turtlebot4ComVerify/c3_protocol.py": "7c8f57afee0919c0a18507dd1cfb2d82e377364e850a9a2740353f7a4a99423e",
+            "turtlebot4ComVerify/c3_three_pi.py": "0ed2f30ecd3a43e5f53305c3a0471ad082b5e5a063cb797de2b0cb0af7e1ee90",
+            "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+            "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+            "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+            "turtlebot4ComVerify/core.py": "fc69eadc7bdb81230645a8dea759c861d21805ae3c29aba0f6549302d7aa9477",
+            "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+            "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+            "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+            "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+            "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+            "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+            "turtlebot4ComVerify/metadata.py": "c8d33f6cb19f80d8d714038e6095cc4efe2c32186a8df2efb652226f52bef156",
+            "turtlebot4ComVerify/network.py": "68db10eedb2ec124358cba5f5d17298294217f9677067c97ce820007d7220e67",
+            "turtlebot4ComVerify/session.py": "0dc2d9fa65f4f295aba7797798f4df7af20eef84d8ef89ea38bd9192de941b7d"
+          },
+          "supplicant_binary_sha256": "b0f1c8ee9bb32153faed468c68390db4691b252ffd6a90e6d3d7b49f4d106bdd"
+        }
+      }
+    }
+  },
+  "schema": "dpgr-n2-profile-v1",
+  "scope": "one fixed 2412 MHz site; A=Pi5 uoc03, B=Pi5 pi5-white, R=Pi4B uoc02; single-radio direct GO-GO SD; synthetic 50 KiB blob; no background traffic",
+  "simulator_use": "Pi-informed nominal profile, not validated distribution. Fit v3 transaction stages from train only; preserve explicit failure/tail sensitivity. N5 needs prospective independent runs.",
+  "split_sha256": "106564d409cc3c03efee6df9f294ba94ad93634a2fa1c8ff47c03e62fb78a3d9",
+  "train_run_ids": [
+    "c2-pair-baseline-20261114b",
+    "c2-pair-sd-20261114f",
+    "c2-sd-first-512-20261114d",
+    "c2-sd-reverse-512-20261114a",
+    "n1-joinpause-20261117a"
+  ],
+  "transaction_table_sha256": "1f9c747254b575f5144e009a93e02764ca21ed8fb7c9861e4dce7fcd7bbdf8fa",
+  "unmeasured_or_sensitivity_only": {
+    "camera_capture_encode_s": "no TurtleBot camera measurement",
+    "distance_rssi_law": "no measured distances",
+    "mobility_radio_effect": "all three Pi stationary",
+    "pi4_to_pi4": "not measured",
+    "radio_range_m": "22 m is scenario assumption, not a Pi measurement",
+    "sd_burst_model": "C2 directional run heterogeneity shows burst risk; do not fit independent packet loss from pooled attempts",
+    "station_count_effect": "C5/C2 blocks not exchangeable with v3; sweep conditional parameter",
+    "v3_join_failure_probability": "unidentifiable from one train run; reserve new N5 Pi block",
+    "v3_join_tail_s": "no empirical quantile; test old v2 failure durations as sensitivity, explicitly versioned",
+    "v3_rollback_s": "not observed under v3; v2 rollback is diagnostic only"
+  },
+  "v3_train_rows": [
+    {
+      "blob_elapsed_s": 19.233,
+      "blob_goodput_kbps": 21.29673,
+      "bytes_inflight_at_detach": 0,
+      "condition": "minimal_idle_v3_no_background_50KiB_one_SD",
+      "detach_to_membership_s": 5.874092,
+      "join_attempts_B": 1,
+      "join_request_to_ip_s": 5.732044,
+      "membership_to_app_s": 0.138367,
+      "release_to_ack_s": 39.241732,
+      "run_id": "n1-joinpause-20261117a",
+      "sd_match_to_detach_s": 5.717937,
+      "sd_rtt_s": 8.188937,
+      "sd_sent_to_match_s": 8.188942,
+      "sd_stage_attempts": 1,
+      "sd_stage_matched": 1,
+      "success": true
+    }
+  ]
+}

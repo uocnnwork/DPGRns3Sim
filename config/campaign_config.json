@@ -1,0 +1,18 @@
+{
+  "robots": [5, 10, 20],
+  "seed_start": 21,
+  "seed_end": 30,
+  "policies": ["dpgr", "demand_only", "coverage_only", "fixed"],
+  "radio_range_m": 17,
+  "arena_m_by_robots": {
+    "5": [20, 12],
+    "10": [32, 20],
+    "20": [40, 27]
+  },
+  "demand_interval_s": [181, 220],
+  "demand_lifetime_s": 180,
+  "delivery_deadline_s": 60,
+  "mobility_speed_mps": [0.15, 0.5],
+  "omit_source_image_ack": true,
+  "output": "result/test21to30_17m_smallerArena"
+}
